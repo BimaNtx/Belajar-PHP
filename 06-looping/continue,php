@@ -1,0 +1,18 @@
+<?php
+  // Daftar jadwal selama 7 hari
+  $jadwal_latihan = ["Pull-ups", "Squats", "Istirahat", "Chin-ups", "Planks", "Istirahat", "Lateral raises"];
+
+  echo "<h3>=== Jadwal Latihan Fisik ===</h3>";
+
+  for ($i = 0; $i < count($jadwal_latihan); $i++) {
+      $hari = $i + 1;
+      $jenis_latihan = $jadwal_latihan[$i];
+
+      if ($jenis_latihan == "Istirahat") {
+          echo "Hari ke-$hari: Waktunya *rest day*, skip latihan dulu! <br>";
+          continue; 
+      }
+
+      echo "Hari ke-$hari: Fokus eksekusi $jenis_latihan. Ayo semangat! <br>";
+  }
+?>
